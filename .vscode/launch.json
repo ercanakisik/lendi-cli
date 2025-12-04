@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug",
+      "command": "npm run debug",
+      "request": "launch",
+      "type": "node-terminal"
+    },
+    {
+      "name": "Test",
+      "command": "npm test",
+      "request": "launch",
+      "type": "node-terminal"
+    }
+  ]
+}
